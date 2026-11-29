@@ -13,7 +13,7 @@
   "dependencies": {
     "@mlc-ai/web-llm": "^0.2.89",
     "@popperjs/core": "^2.11.8",
-    "@types/leaflet": "^1.9.22",
+    "@types/leaflet": "^1.9.23",
     "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
     "leaflet": "^1.9.4",
