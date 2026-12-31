@@ -436,7 +436,7 @@ jobs:
       - name: "2. Primary: Audit Live Website with Lighthouse"
         id: lighthouse_live
         continue-on-error: true
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             ${{ secrets.NEXT_PUBLIC_SITE_URL || vars.NEXT_PUBLIC_SITE_URL || 'https://afrizahanif.com' }}
@@ -455,7 +455,7 @@ jobs:
 
       - name: "3b. Fallback: Audit Static Build with Lighthouse"
         if: steps.lighthouse_live.outcome != 'success'
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: './lighthouserc-static.json'
           uploadArtifacts: true
